@@ -11,7 +11,7 @@
 
 Certified Claude FDE & AI safety researcher, Techstars alum.
 
-Founded 7 companies · [braylo.si](https://braylo.si): AI implementation for small businesses · install@braylo.si
+Founded 7 companies · [braylo.si](https://braylo.si): Superintelligence for Startups · install@braylo.si
 
 ## Featured
 

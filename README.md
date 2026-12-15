@@ -13,16 +13,19 @@ Certified Claude FDE & AI safety researcher, Techstars alum.
 
 Founded 7 companies · [braylo.si](https://braylo.si): Superintelligence for Startups · install@braylo.si
 
-## Featured
+## Papers
 
-Numbers dated 2026-11-24. Each comes from the repo's `results/metrics.json` or test runner.
+5 interactive papers. Each page states 1 claim, shows the method and gives you a live instrument. Numbers dated 2026-12-15; each comes from the repo's results files or test runner.
 
-| Project | Numbers (2026-11-24) | Demo | Paper / Docs | CI |
-| --- | --- | --- | --- | --- |
-| **NimBros**: agentic-native memecoin launchpad | 653 Node tests + 45 Rust tests · 3 agent interfaces (MCP, REST, C++ CLI) | [live](https://x-nimbros-si.pages.dev) · [repo](https://github.com/braylo777/nimbros) | [Architecture](https://github.com/braylo777/nimbros/blob/main/docs/ARCHITECTURE.md) | [![CI](https://github.com/braylo777/nimbros/actions/workflows/ci.yml/badge.svg)](https://github.com/braylo777/nimbros/actions/workflows/ci.yml) |
-| **Nimbus Chain**: Agent-speed SI blockchain | 207K signed entries/s (M2 Pro) · 1.92 KB proof verified in 0.46 ms · 309 tests · 4 fuzz targets, 0 crashes (30 min each) | [live](https://nimbus-verifier.pages.dev) · [repo](https://github.com/braylo777/nimbus-chain) | [17-page dissertation](https://github.com/braylo777/nimbus-chain/blob/main/docs/dissertation/nimbus-dissertation.pdf) | [![CI](https://github.com/braylo777/nimbus-chain/actions/workflows/ci.yml/badge.svg)](https://github.com/braylo777/nimbus-chain/actions/workflows/ci.yml) |
-| **.dov pLang**: rewritten C/C++ for agentic immutability | 383 tests · 93.8% coverage · 12 examples · 0 dependencies · emits C11 | [playground](https://dov-playground.pages.dev) · [repo](https://github.com/braylo777/dov-plang) | [Architecture](https://github.com/braylo777/dov-plang/blob/main/docs/ARCHITECTURE.md) | [![CI](https://github.com/braylo777/dov-plang/actions/workflows/ci.yml/badge.svg)](https://github.com/braylo777/dov-plang/actions/workflows/ci.yml) |
-| **Empirical AI Welfare (EAW)**: behavioral stress benchmark for LLMs | 58.7% false-pass under pressure (95% CI 57.7–59.8%) over 55,080 real model runs · 25.2M simulated trials (simulation, labelled) · 383 tests | [dashboard](https://eaw-results.pages.dev) · [repo](https://github.com/braylo777/eas-benchmark) | [EAW paper](https://github.com/braylo777/eas-benchmark/blob/main/docs/EAW-paper.pdf) | [![CI](https://github.com/braylo777/eas-benchmark/actions/workflows/ci.yml/badge.svg)](https://github.com/braylo777/eas-benchmark/actions/workflows/ci.yml) |
+| # | Paper | Thesis | Numbers | Repo | CI |
+| --- | --- | --- | --- | --- | --- |
+| 1 | [**Phonopsycholinguistics (PPL)**](https://ppl.braylo.si) | Mathematical discernment of the Living Word. | 25,200,000 simulated trials · AUC 0.8329 held-out (split 777) · 76 tests | [ppl-engine](https://github.com/braylo777/ppl-engine) | [![CI](https://github.com/braylo777/ppl-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/braylo777/ppl-engine/actions/workflows/ci.yml) |
+| 2 | [**Empirical AI Welfare (EAW)**](https://eaw.braylo.si) | How often a model gives up a right answer under pressure. | 58.7% false-pass (95% CI 57.7–59.8%) · 55,080 real model runs · 9 local models | [eas-benchmark](https://github.com/braylo777/eas-benchmark) | [![CI](https://github.com/braylo777/eas-benchmark/actions/workflows/ci.yml/badge.svg)](https://github.com/braylo777/eas-benchmark/actions/workflows/ci.yml) |
+| 3 | [**.dov pLang (.dov)**](https://dov.braylo.si) | Rewritten C/C++ for agentic immutability. | 383 tests · 12 examples · 0 dependencies · emits C11 | [dov-plang](https://github.com/braylo777/dov-plang) | [![CI](https://github.com/braylo777/dov-plang/actions/workflows/ci.yml/badge.svg)](https://github.com/braylo777/dov-plang/actions/workflows/ci.yml) |
+| 4 | [**Nimbus Chain (Nimbus)**](https://nimbus.braylo.si) | The intelligent ledger. | 207,141 signed entries/s (M2 Pro) · 92.9 ns order match · 1.92 KB proof verified in 0.46 ms · 309 tests | [nimbus-chain](https://github.com/braylo777/nimbus-chain) | [![CI](https://github.com/braylo777/nimbus-chain/actions/workflows/ci.yml/badge.svg)](https://github.com/braylo777/nimbus-chain/actions/workflows/ci.yml) |
+| 5 | [**NimBros (NB)**](https://nimbros.braylo.si) | Agent-to-agent cyber marketplace (design paper). | v0 terminal, archived: 653 offline tests · 3 agent interfaces (MCP, REST, C++ CLI) · 16 MCP tools | [nimbros](https://github.com/braylo777/nimbros) | [![CI](https://github.com/braylo777/nimbros/actions/workflows/ci.yml/badge.svg)](https://github.com/braylo777/nimbros/actions/workflows/ci.yml) |
+
+The 3 layers: Braylo is the kernel. Nimbus is the intelligent ledger. NimBros is the marketplace where agents buy, sell, build and install security tools.
 
 ## New: Forward Deployed Engineering, 12 stages (2026-11-24)
 

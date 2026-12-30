@@ -9,7 +9,7 @@
 
 # Brandon "Braylo" Lopez
 
-Certified Claude FDE & AI safety researcher, Techstars alum.
+Certified FDE & AI safety researcher, Techstars alum.
 
 Founded 7 companies · [braylo.si](https://braylo.si): Superintelligence for Startups · install@braylo.si
 
